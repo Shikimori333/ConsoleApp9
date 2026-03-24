@@ -12,3 +12,4 @@ C:\Users\323326\source\repos\ConsoleApp9\ConsoleApp9\obj\Debug\net8.0\refint\Con
 C:\Users\323326\source\repos\ConsoleApp9\ConsoleApp9\obj\Debug\net8.0\ConsoleApp9.pdb
 C:\Users\323326\source\repos\ConsoleApp9\ConsoleApp9\obj\Debug\net8.0\ConsoleApp9.genruntimeconfig.cache
 C:\Users\323326\source\repos\ConsoleApp9\ConsoleApp9\obj\Debug\net8.0\ref\ConsoleApp9.dll
+C:\Users\323326\source\repos\ConsoleApp9\ConsoleApp9\obj\Debug\net8.0\ConsoleApp9.sourcelink.json
